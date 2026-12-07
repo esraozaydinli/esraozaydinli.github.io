@@ -14,7 +14,7 @@ const arrows = (w = 54, h = 18, id = 'arrows') => `<svg width="${w}" height="${h
 
 function img(id, alt = '', eager = false) {
   const s = SIZES[id] || [1200, 800];
-  return `<img src="a/${id}.webp" width="${s[0]}" height="${s[1]}" alt="${esc(alt)}"${eager ? '' : ' loading="lazy" decoding="async"'}>`;
+  return `<img src="${id}.webp" width="${s[0]}" height="${s[1]}" alt="${esc(alt)}"${eager ? '' : ' loading="lazy" decoding="async"'}>`;
 }
 
 /* ---------- lightbox ---------- */
@@ -22,7 +22,7 @@ let lbList = [], lbIdx = 0;
 function lbShow(i) {
   lbIdx = (i + lbList.length) % lbList.length;
   const id = lbList[lbIdx];
-  $('#lbi').src = `a/${id}.webp`;
+  $('#lbi').src = `${id}.webp`;
   $('#lbc').textContent = `${lbIdx + 1} / ${lbList.length}`;
 }
 function lbOpen(list, i) { lbList = list; $('#lb').hidden = false; lbShow(i); $('#lbx').focus(); document.body.style.overflow = 'hidden'; }
@@ -143,7 +143,7 @@ function home() {
   </section>
 
   <section class="film">
-    <video class="film-v" src="a/elkebair-loop.mp4" poster="a/ek-100.webp" autoplay muted loop playsinline aria-hidden="true"></video>
+    <video class="film-v" src="elkebair-loop.mp4" poster="ek-100.webp" autoplay muted loop playsinline aria-hidden="true"></video>
     <div class="wrap film-in">
       <span class="kicker">${t('filmKicker')}</span>
       <h2>el-Kebair</h2>
@@ -182,7 +182,7 @@ function blocks(p) {
     if (b.type === 'phones') return `<div class="phones" data-gal="${b.items}">${b.items.map(id => `<button class="zoom" data-zoom="${id}">${img(id, L(p.title))}</button>`).join('')}</div>`;
     if (b.type === 'logos') return `<div class="logogrid">${b.items.map(id => `<div>${img(id, id.replace('logo-', ''))}</div>`).join('')}</div>`;
     if (b.type === 'qr') return `<div class="qr">${img(b.id, 'QR')}<p>${t('scanQr')}</p></div>`;
-    if (b.type === 'video') return `<div class="video"><video controls playsinline preload="metadata" poster="a/${b.poster}.webp" src="${b.src}"></video></div>`;
+    if (b.type === 'video') return `<div class="video"><video controls playsinline preload="metadata" poster="${b.poster}.webp" src="${b.src}"></video></div>`;
     if (b.type === 'link') return `<p><a class="btn" href="${LINKS[b.href]}" target="_blank" rel="noopener">${t(b.label)} ${arrows(42, 14, 'arrows-b')}</a></p>`;
     if (b.type === 'credits') return `<div class="credits"><h3>${t('team')}</h3><dl>${b.rows.map(([r, n]) => `<dt>${esc(r)}</dt><dd${n === 'Esra Özaydınlı' ? ' class="me"' : ''}>${esc(n)}</dd>`).join('')}</dl><p class="spec">${t('specs')}: ${esc(b.specs)}</p></div>`;
     return '';

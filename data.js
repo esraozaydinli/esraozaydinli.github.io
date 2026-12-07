@@ -112,7 +112,7 @@ window.PROJECTS = [
       en: 'el-Kebair: the great sins, forbidden by faith, that break moral norms and can bring grave consequences. A short film on the seven deadly sins, shot in İzmir by a team of seven.'
     },
     blocks: [
-      { type: 'video', src: 'a/elkebair.mp4', poster: 'ek-cover' },
+      { type: 'video', src: 'elkebair.mp4', poster: 'ek-cover' },
       { type: 'grid', cols: 2, items: ['ek-20', 'ek-100', 'ek-45', 'ek-58'] },
       { type: 'credits', rows: [
         ['Project & Shooting & Costume Mgmt', 'Yiğitcan Özşahin'],
