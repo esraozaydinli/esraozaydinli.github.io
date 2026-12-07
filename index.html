@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esra Özaydınlı Portfolyo</title>
+<meta name="claude:search" content="Bir grafik tasarımcının kişisel portfolyo sitesi: giriş ekranı, seçili işlerden bir kolaj, kitap kapağı ve afiş rafı, kayan kartpostal şeridi, mobil uygulama vaka çalışması ve kısa film sayfası. Lacivert, sarı ve kırmızı renklerde, Bauhaus şekilleri ve 3D karakterle tasarlanmış, Türkçe ve İngilizce iki dilli bir tasarımcı portfolyosu.">
+<meta name="description" content="Esra Özaydınlı — grafik tasarımcı. Marka kimliği, UI/UX, sosyal medya, basılı medya ve film çalışmaları.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Inter+Tight:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion — a young designer's portfolio, cheerful and confident
+   IDEA   her printed PDF portfolio come alive: striped sun bands, navy rounded panels, yellow text cards, triple-arrow marks
+   PICTURE the 3D character standing in a Bauhaus mosaic (intro + hero), then the work itself as collage, shelf and moving strips
+   COLOUR white ground, navy #224292 dominant, sun #f9b70e support, red #e4371d accent, sky and green from the portrait ring
+   TYPE   Baloo 2 800 (Turkish-complete stand-in for Peachy Keen) + Inter Tight (stand-in for Neue Haas Grotesk)
+   LAYOUT laptop: hero text left / character ring right, 6-col collage; phone: stacked title, picture, actions */
+:root{color-scheme:light;--navy:#224292;--navy2:#1a3474;--sun:#f9b70e;--cream:#fbe8bd;--red:#e4371d;--sky:#0b84c6;--green:#129a4a;--pink:#f3a39b;--ink:#17181a;--mute:#5b6070;--bg:#fff;--line:#e6e2d8;
+--fd:"Baloo 2","Peachy Keen JF",system-ui,sans-serif;--ft:"Inter Tight","Neue Haas Grotesk Display Pro",Helvetica,Arial,sans-serif;--r:34px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--ft);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{font-family:var(--fd);font-weight:800;line-height:1.08;letter-spacing:.005em;margin:0;text-wrap:balance}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.stripes{height:16px;background:repeating-linear-gradient(-55deg,var(--sun) 0 22px,var(--cream) 22px 34px)}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 18px;font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:10px 24px;border-radius:999px;border:0;background:var(--sun);color:var(--navy);font-weight:800;text-decoration:none;font-size:17px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.sec{padding-block:clamp(48px,7vw,96px)}
+.sec-h{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;margin-bottom:28px}
+.sec-h h2{font-size:clamp(32px,4.4vw,50px);color:var(--navy)}
+.sec-h p{margin:0;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="bstripe" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#0b84c6"/><rect y="5" width="8" height="3" fill="#fff"/></pattern>
+    <pattern id="tstripe" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#f9b70e"/><rect y="5" width="8" height="3" fill="#fff"/></pattern>
+    <symbol id="arrows" viewBox="0 0 120 40"><path d="M0 0 L38 20 L0 40Z" fill="url(#tstripe)"/><path d="M30 0 L68 20 L30 40Z" fill="#e4371d"/><path d="M60 0 L98 20 L60 40Z" fill="#224292"/></symbol>
+    <symbol id="arrows-n" viewBox="0 0 120 40"><path d="M0 0 L38 20 L0 40Z" fill="url(#tstripe)"/><path d="M30 0 L68 20 L30 40Z" fill="#e4371d"/><path d="M60 0 L98 20 L60 40Z" fill="#0b84c6"/></symbol>
+    <symbol id="arrows-g" viewBox="0 0 120 40"><path d="M0 0 L38 20 L0 40Z" fill="#129a4a"/><path d="M30 0 L68 20 L30 40Z" fill="#e4371d"/><path d="M60 0 L98 20 L60 40Z" fill="#0b84c6"/></symbol>
+    <symbol id="arrows-b" viewBox="0 0 120 40"><path d="M0 0 L38 20 L0 40Z" fill="url(#bstripe)"/><path d="M30 0 L68 20 L30 40Z" fill="#e4371d"/><path d="M60 0 L98 20 L60 40Z" fill="#224292"/></symbol>
+    <symbol id="arrows-l" viewBox="0 0 120 40"><path d="M120 0 L82 20 L120 40Z" fill="url(#tstripe)"/><path d="M90 0 L52 20 L90 40Z" fill="#e4371d"/><path d="M60 0 L22 20 L60 40Z" fill="#224292"/></symbol>
+  </defs>
+</svg>
+
+<div class="portal" id="portal" aria-hidden="true"><div class="disc"></div></div>
+<div id="intro" class="intro" role="dialog" aria-label="Esra Özaydınlı">
+  <div class="intro-art" aria-hidden="true"><div class="mosaic" id="mosaic"></div><img class="intro-char" src="a/char.webp" width="913" height="1100" alt="" fetchpriority="high"><div class="dash-ring"></div></div>
+  <div class="intro-text">
+    <div class="intro-top"><span class="pill" style="background:var(--sun);color:var(--navy)" data-t="role">Grafik Tasarımcı</span><div class="lang" data-lang></div></div>
+    <h1 class="intro-name">Esra<br>Özaydınlı</h1>
+        <button class="btn intro-go" id="enter"><span data-t="enter">Gir</span><svg width="54" height="18"><use href="#arrows-b"/></svg></button>
+  </div>
+</div>
+
+<header class="top">
+  <div class="stripes"></div>
+  <div class="wrap bar">
+    <a class="brand" href="#">Esra Özaydınlı</a>
+    <nav class="nav" id="nav" aria-label="Menü"></nav>
+    <div class="lang" data-lang></div>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<footer class="foot" id="iletisim">
+  <div class="wrap foot-in">
+    <div class="foot-text">
+      <h2 data-t="contactTitle">Birlikte bir şey tasarlayalım</h2>
+      <p data-t="contactLead">Proje, staj ya da iş birliği için yazabilirsiniz.</p>
+      <div class="contact" id="contact"></div>
+      <div class="socials" id="socials"></div>
+    </div>
+    <div class="foot-char"><span class="bubble" data-t="hello">Merhaba!</span><img src="a/char.webp" width="913" height="1100" alt="" loading="lazy"></div>
+  </div>
+  <div class="wrap foot-meta"><span>© <span id="yr">2026</span> Esra Özaydınlı</span><span data-t="rights">Tüm hakları saklıdır.</span></div>
+  <div class="stripes"></div>
+</footer>
+
+<div class="lb" id="lb" hidden>
+  <button class="lb-x" id="lbx" aria-label="Kapat">×</button>
+  <button class="lb-nav lb-p" id="lbp" aria-label="Önceki"><svg width="40" height="14"><use href="#arrows-l"/></svg></button>
+  <figure class="lb-fig"><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure>
+  <button class="lb-nav lb-n" id="lbn" aria-label="Sonraki"><svg width="40" height="14"><use href="#arrows"/></svg></button>
+</div>
+
+<script src="sizes.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
