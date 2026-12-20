@@ -177,8 +177,8 @@ window.PROJECTS = [
     title: { tr: 'Kadın Çalışmaları', en: 'Women’s Studies' },
     kicker: { tr: 'Kitap kapağı · Cilt 1 ve Cilt 2', en: 'Book covers · Volumes 1 and 2' },
     summary: {
-      tr: '"Kadın Çalışmaları: Nereden Başlasam" kitabı için hazırladığım ilk kapakta, kitabın ismindeki "başlangıç" sorusuna görsel bir yanıt olarak 1848 Seneca Falls Konvansiyonu referans alındı. Serinin ikinci cildinde ise Türkiye’de kadınların oy hakkını ilk kez kullandığı 1930 Belediye Seçimleri temel alındı; ilk ciltteki tarihsel illüstrasyon dili ve klasik serif tipografi korunurken sepya tonları bordo zeminle buluştu.',
-      en: 'For the first cover of “Kadın Çalışmaları: Nereden Başlasam” (Women’s Studies: Where Do I Begin), the 1848 Seneca Falls Convention answers the book’s question of where to begin. The second volume draws on Türkiye’s 1930 municipal elections, when women first voted; it keeps the historical illustration style and classic serif type of the first, now in sepia on burgundy.'
+      tr: '"Kadın Çalışmaları: Nereden Başlasam" kitabı için hazırladığım ilk kapakta, kitabın ismindeki "başlangıç" sorusuna görsel bir yanıt olarak 1848 Seneca Falls Konvansiyonu referans alındı. Serinin ikinci cildinde ise Türkiye’de kadınların ilk kez oy kullandığı 1930 Belediye Seçimleri’ne ait arşiv fotoğrafını kendim renklendirdim; ilk ciltteki klasik serif tipografi ve çerçeveli kompozisyon korunurken, renkli fotoğraf bordo zeminle buluşarak kapağa tarihsel bir belge niteliği kazandırdı.',
+      en: 'For the first cover of “Kadın Çalışmaları: Nereden Başlasam” (Women’s Studies: Where Do I Begin), the 1848 Seneca Falls Convention answers the book’s question of where to begin. For the second volume I colourised an archival photograph of Türkiye’s 1930 municipal elections, when women voted for the first time. The classic serif type and framed layout of the first volume stay, while the colour photograph on a burgundy ground gives the cover the feel of a historical document.'
     },
     blocks: [
       { type: 'grid', cols: 2, items: ['kc-1', 'kc-2'] },
